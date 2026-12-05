@@ -19,7 +19,7 @@ paginate = 5
   disableSpecial1stPost = true
   [params.homeInfoParams]
     Title = "Digital Investigator"
-    Content = "I investigate how systems get compromised, then write up how it happened in turn helping organisation recover and mitigate threats proficiently. DFIR case work, technical projects, and forensic tooling."
+    Content = "I investigate how systems get compromised, then build the detections that would have caught it. DFIR casework, SOC lab, and forensic tools."
   [[params.socialIcons]]
     name = "linkedin"
     url = "https://linkedin.com/in/shofadekanidris"

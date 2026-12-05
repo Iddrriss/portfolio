@@ -8,7 +8,7 @@ summary: "setting up for Endpoint forensics."
 tags: ["Velociraptor", "Ubuntu server", "Endpoint detection", "SOC LAB"]
 ---
 
-![image](images.jpg)
+![velociraptor image](v-image.jpg)
 
 
 There's a gap most SOC setups ignore. Alerts fire, the SIEM lights up, and then what? You SSH into the machine and start poking around, hoping you remember which files to check and which commands leave the least footprint. That works until it doesn't, you are drown in multiple files in across endpoints or you don't even know where to start checking from or the attacker already deleted the obvious stuff.
